@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block start %}
+
+    <div class="container py-5">
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+                <p class="text-uppercase text-primary fw-semibold mb-2">Welcome to Async Creations Home Page</p>
+                <h1 class="display-5 fw-bold mb-4">This is Demo Home page built using Django.</h1>
+                <p class="lead text-muted mb-4">A clean, simple starting point for our web app. This page is a foundation for our homepage, dashboard, or landing page.</p>
+                <div class="d-flex gap-3">
+                    <a href="{% url 'under_construction' %}" class="btn btn-primary btn-lg">Explore features</a>
+                    <a href="{% url 'under_construction' %}" class="btn btn-outline-secondary btn-lg">Contact us</a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center mt-4 mt-lg-0">
+                <div class="p-5 bg-light rounded-4 shadow-sm">
+                    <h2 class="h4 mb-3">Ready to get started?</h2>
+                    <p class="mb-0 text-muted">Launch your app, connect your models, and customize your pages in minutes.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="features" class="row g-4 mb-5">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h5">Clean layout</h3>
+                        <p class="text-muted">A simple structure that is easy to expand and style for any project.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h5">Responsive design</h3>
+                        <p class="text-muted">Optimized for all screen sizes with Bootstrap’s responsive grid.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="h5">Easy customization</h3>
+                        <p class="text-muted">Add your own sections, colors, and content to make it your own.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="contact" class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="p-4 p-md-5 bg-primary text-white rounded-4 shadow-sm">
+                    <h2 class="h4 mb-3">Need support or want to learn more?</h2>
+                    <p class="mb-0">Reach out and we’ll help you turn this starter into a polished production site.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+{% endblock %}
