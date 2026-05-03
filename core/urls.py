@@ -15,11 +15,13 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 
+from django.db import router
 from django.contrib import admin
 from django.urls import path
 
 from starter.views import *
 from accounts.views import *
+from photographers_reg.views import *
 
 urlpatterns = [
     path(route='', view=home_pg, name="home_pg"),
@@ -29,6 +31,10 @@ urlpatterns = [
     path(route='logout/', view=logout_page, name='logout'),
 
     path(route='under-construction/', view=under_construction, name="under_construction"),
+
+
+    # photographers-registration form
+    path(route='photographers_registration/', view=photographers_registration, name='photographers_registration'),
 
 
     path("admin/", admin.site.urls),
